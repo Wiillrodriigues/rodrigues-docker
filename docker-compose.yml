@@ -1,0 +1,7 @@
+services:
+  portfolio:
+    build: .
+    container_name: meu-portfolio
+    restart: always
+    ports:
+      - "8080:80"  # Mapeia a porta 8080 da máquina para a porta 80 do container
