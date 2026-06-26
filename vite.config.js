@@ -6,10 +6,8 @@ export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), "");
   
   return {
-    // Configuração dinâmica:
-    // Se for fazer o build para o GitHub Pages (production), usa "/meu-portfolio/".
-    // Se estiver a programar localmente (development), usa a raiz limpa "/".
-    base: mode === "production" ? "/meu-portfolio/" : "/", 
+    // Como agora você usa domínio customizado, a base é sempre a raiz.
+    base: "/", 
     plugins: [react(), tailwindcss()],
     server: {
       open: true,
