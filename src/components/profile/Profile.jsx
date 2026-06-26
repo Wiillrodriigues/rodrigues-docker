@@ -54,7 +54,7 @@ const Profile = () => {
             </a> */}
            <a
   className={`btn xxs:btn-lg px-6 max-xs:px-2 xxs:py-3 border border-picto-primary bg-picto-primary text-white duration-300 transition-all hover:bg-transparent hover:text-picto-primary ms-4 text-xs xxs:text-[14px] sm:text-[16px] rounded-md`}
-  href="/will.pdf" // Caminho onde você vai jogar o arquivo PDF do seu CV
+  href="/William Rodrigues - 26 (1).pdf" // Caminho onde você vai jogar o arquivo PDF do seu CV
   target="_blank"
   rel="noopener noreferrer"
               >
