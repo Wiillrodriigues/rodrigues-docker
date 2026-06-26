@@ -3,7 +3,7 @@ import Profile from "../components/profile/Profile";
 import WorkProcess from "../components/workProcess/WorkProcess";
 import Portfolio from "../components/portfolio/Portfolio";
 import WorkTogether from "../components/workTogether/WorkTogether";
-import Blog from "../components/blog/Blog";
+// import Blog from "../components/blog/Blog";
 import Profession from "../components/profession/Profession";
 import HappyClients from "../components/happyClients/HappyClients";
 import Testimonial from "../components/testimonial/Testimonial";
@@ -29,7 +29,7 @@ const Home = () => {
         <WorkProcess />
       </section>
 
-      <div className="bg-soft-white pt-40"></div>
+      <div className="bg-soft-white pt-30"></div>
       
       {/* ID do Portfólio */}
       <section id="portfolio">
@@ -41,17 +41,16 @@ const Home = () => {
       </div>
 
       {/* ID do Blog / Artigos */}
-      <section id="blog" className="blog-background">
+      {/* <section id="blog" className="blog-background">
         <Blog />
-      </section>
-
+      </section> */}
+      
       {/* ID dos Serviços */}
       <section id="servicos" className="bg-soft-white">
         <Profession />
       </section>
 
-      <HappyClients />
-      <Testimonial />
+     
 
       {/* ID do Contato */}
       <section id="contact">

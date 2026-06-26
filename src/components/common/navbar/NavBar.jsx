@@ -9,7 +9,7 @@ const navItems = [
   { id: 1, name: "Início", url: "introduction" },
   { id: 2, name: "Sobre", url: "profile" },
   { id: 4, name: "Portfólio", url: "portfolio" },
-  { id: 5, name: "Blog", url: "blog" },
+  // { id: 5, name: "Blog", url: "blog" },
   { id: 6, name: "Serviços", url: "services" },
   { id: 7, name: "Contato", url: "contact" }, 
 ];
